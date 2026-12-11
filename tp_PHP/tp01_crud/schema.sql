@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS tp_php
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
+
+USE tp_php;
+
+CREATE TABLE IF NOT EXISTS items (
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(150) NOT NULL,
+    description TEXT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_items_name (name)
+) ENGINE=InnoDB;

@@ -1,0 +1,7 @@
+; Copy this file to php.ini and set extension_dir to your PHP installation's ext directory.
+extension_dir = "C:\path\to\php\ext"
+extension=php_pdo_mysql.dll
+extension=php_fileinfo.dll
+file_uploads=On
+upload_max_filesize=6M
+post_max_size=8M

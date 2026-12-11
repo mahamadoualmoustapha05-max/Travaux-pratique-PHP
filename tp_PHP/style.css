@@ -1,0 +1,180 @@
+:root {
+    font-family: system-ui, "Segoe UI", sans-serif;
+    color: #172033;
+    background: #f3f6fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+a {
+    color: #185ba4;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem max(1.25rem, calc((100% - 1050px) / 2));
+    background: #173a68;
+}
+
+.topbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.container {
+    width: min(100% - 2rem, 1050px);
+    margin: 2rem auto;
+}
+
+.panel,
+.card,
+.file-card,
+.table-wrap {
+    border: 1px solid #dce3ee;
+    border-radius: .7rem;
+    background: white;
+    box-shadow: 0 4px 16px #173a680c;
+}
+
+.panel {
+    padding: clamp(1rem, 3vw, 2rem);
+}
+
+.cards,
+.file-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.card {
+    display: grid;
+    gap: .6rem;
+    padding: 1.2rem;
+    color: inherit;
+    text-decoration: none;
+}
+
+.card span,
+.muted {
+    color: #5a6679;
+}
+
+form {
+    display: grid;
+    gap: .65rem;
+}
+
+label {
+    font-weight: 650;
+}
+
+input,
+textarea,
+select,
+button {
+    font: inherit;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: .7rem .8rem;
+    border: 1px solid #bdc9d9;
+    border-radius: .45rem;
+    background: white;
+}
+
+textarea {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+button,
+.button {
+    width: fit-content;
+    padding: .65rem 1rem;
+    border: 0;
+    border-radius: .45rem;
+    color: white;
+    background: #1958a6;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.button.secondary,
+button.secondary {
+    color: #173a68;
+    background: #e8eef7;
+}
+
+.notice,
+.error {
+    padding: .8rem 1rem;
+    border-radius: .45rem;
+}
+
+.notice {
+    border: 1px solid #badcc8;
+    color: #15552d;
+    background: #eaf7ef;
+}
+
+.error {
+    border: 1px solid #e8bdc2;
+    color: #8c2030;
+    background: #fff0f1;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: .75rem;
+    border-bottom: 1px solid #e3e8f0;
+    text-align: left;
+    vertical-align: top;
+}
+
+.file-card {
+    display: grid;
+    align-content: start;
+    gap: .7rem;
+    padding: 1rem;
+}
+
+.preview {
+    width: 100%;
+    max-height: 190px;
+    object-fit: contain;
+    background: #f3f6fb;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .6rem;
+}
